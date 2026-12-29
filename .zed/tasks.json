@@ -1,0 +1,18 @@
+// 命令面板里选 task: spawn 运行
+[
+  {
+    "label": "检查（提交前）",
+    "command": "out=$(gofmt -l .); if [ -n \"$out\" ]; then echo \"没格式化：$out\"; exit 1; fi; go vet ./... && go test -race ./...",
+    "save": "all"
+  },
+  {
+    "label": "集成测试（要开 Docker）",
+    "command": "go test -race -tags=integration ./...",
+    "save": "all"
+  },
+  {
+    "label": "运行 agent",
+    "command": "if [ -f .env ]; then set -a; . ./.env; set +a; fi; go run ./cmd/agent",
+    "save": "all"
+  }
+]

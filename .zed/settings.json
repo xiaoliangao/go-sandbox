@@ -1,0 +1,34 @@
+// 只对这个项目生效。
+// 保存时格式化、整理 import、用 Tab 缩进，都是 Zed 对 Go 的默认行为，这里不重复写。
+{
+  // 学习规范：自己写代码，关掉 AI 补全（gopls 的普通补全不受影响）
+  "show_edit_predictions": false,
+
+  // 测试函数上方显示“运行测试”
+  "code_lens": "on",
+
+  // 在代码里显示推断出的类型和参数名，看熟了可以把 enabled 改成 false
+  "inlay_hints": {
+    "enabled": true
+  },
+
+  "lsp": {
+    "gopls": {
+      "initialization_options": {
+        // 多做一层静态检查，提示常见错误和多余写法
+        "staticcheck": true,
+        // 让带 integration 标签的测试文件也有补全和报错
+        "buildFlags": ["-tags=integration"],
+        "hints": {
+          "assignVariableTypes": true,
+          "rangeVariableTypes": true,
+          "parameterNames": true,
+          "functionTypeParameters": false,
+          "constantValues": false,
+          "compositeLiteralFields": false,
+          "compositeLiteralTypes": false
+        }
+      }
+    }
+  }
+}
