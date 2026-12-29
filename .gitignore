@@ -1,0 +1,20 @@
+# 密钥
+.env
+.env.*
+!.env.example
+
+# 任务单和学习日志，只留在本地
+learn/
+
+# 编译和测试产物
+/bin/
+*.test
+*.out
+*.prof
+
+# 系统和工具
+.DS_Store
+.idea/
+.vscode/
+.artideck
+.playwright-mcp/
