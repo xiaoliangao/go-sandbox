@@ -2,7 +2,8 @@
 
 用 Go 写的个人 cloud agent。人和 AI 都按这份规范来。
 
-- 产品和进度：[reference/README.md](reference/README.md)
+- **学到哪了**：[reference/progress.md](reference/progress.md)
+- 产品和框架：[reference/README.md](reference/README.md)
 - 计划和验收：[reference/plan.md](reference/plan.md)
 - 设计和决策：[reference/design.md](reference/design.md)
 - 学习方式：[reference/learning.md](reference/learning.md)
@@ -17,6 +18,14 @@
 - 没有要求就不提交、不推送。
 - 说“通过”之前必须真的跑过，并贴出命令和结果。
 
+怎么带作者：
+
+- 开工前先读 `reference/progress.md`，从里面写的下一小步接着来；收工时更新它和 `learn/log.md`。
+- 按零基础讲，用大白话，不拿别的语言打比方。
+- **一次只给一小步**，只引入一个新东西：改哪里、每行什么意思、运行后应该看到什么。做完再给下一步，不要一次给整张任务单。
+- 先用别的题目举例（如书和书架），再让作者照着写自己的。写不出来就拆得更小，或者先做一半、留几个空让作者填。
+- 作者说“改好了”，就直接读文件、运行、检查，不用让作者贴代码。
+
 ## 目录
 
 ```
@@ -26,7 +35,7 @@ cmd/sandboxd/     沙箱服务（阶段 2 起）
 internal/         业务代码，按职责分包
 docs/             每一步的设计记录，作者自己写
 reference/        计划、设计、资料、学习规范
-learn/            任务单和学习日志，不进 git
+learn/            任务单、学习日志、练习用的假模型
 ```
 
 - `main.go` 只做读配置、组装、启动，逻辑放 `internal/`。

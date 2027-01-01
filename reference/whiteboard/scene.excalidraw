@@ -1,0 +1,6571 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "ryugi",
+  "elements": [
+    {
+      "id": "f-arch",
+      "type": "frame",
+      "x": -340,
+      "y": -20,
+      "width": 1860,
+      "height": 1400,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": null,
+      "seed": 1762732216,
+      "version": 2,
+      "versionNonce": 673055648,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555895,
+      "link": null,
+      "locked": false,
+      "name": "1 · 总体框架",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-you",
+      "type": "rectangle",
+      "x": -300,
+      "y": 50,
+      "width": 140,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "a1",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 496376360,
+      "version": 2,
+      "versionNonce": 593338441,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-you-web",
+          "type": "arrow"
+        },
+        {
+          "id": "gPu0gb14nkCpEI0kjXagl",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-web",
+      "type": "rectangle",
+      "x": 70,
+      "y": 50,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "a2",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1736149712,
+      "version": 3,
+      "versionNonce": 431722147,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-you-web",
+          "type": "arrow"
+        },
+        {
+          "id": "a-web-api",
+          "type": "arrow"
+        },
+        {
+          "id": "AP5qttbfcDbLlhVjBFvC7",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-you-web",
+      "type": "arrow",
+      "x": -156,
+      "y": 95,
+      "width": 222,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "a3",
+      "roundness": null,
+      "seed": 153126596,
+      "version": 3,
+      "versionNonce": 85904709,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "WTqdfmReqbDdp4mGme4og",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          222,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-you",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-web",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-agentd",
+      "type": "rectangle",
+      "x": 40,
+      "y": 190,
+      "width": 1000,
+      "height": 560,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#eaf3fc",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "a4",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1102240888,
+      "version": 3,
+      "versionNonce": 246702464,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-agentd-redis",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-agentd-t",
+      "type": "text",
+      "x": 409,
+      "y": 204,
+      "width": 338.984375,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "a5",
+      "roundness": null,
+      "seed": 652579856,
+      "version": 2,
+      "versionNonce": 806283917,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555896,
+      "link": null,
+      "locked": false,
+      "fontSize": 20,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "agentd：大脑（可信，拿着 API Key）",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "agentd：大脑（可信，拿着 API Key）",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-api",
+      "type": "rectangle",
+      "x": 70,
+      "y": 245,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "a6",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 274869028,
+      "version": 3,
+      "versionNonce": 1880840991,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-web-api",
+          "type": "arrow"
+        },
+        {
+          "id": "a-api-sched",
+          "type": "arrow"
+        },
+        {
+          "id": "fPN8xvAXM25UyW3ULq781",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-sched",
+      "type": "rectangle",
+      "x": 405,
+      "y": 245,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "a7",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 237042253,
+      "version": 3,
+      "versionNonce": 86662974,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-api-sched",
+          "type": "arrow"
+        },
+        {
+          "id": "a-sched-main",
+          "type": "arrow"
+        },
+        {
+          "id": "RvY9bolHavSeBw2cf2DZ4",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-approve",
+      "type": "rectangle",
+      "x": 740,
+      "y": 245,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "a8",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 623237288,
+      "version": 1,
+      "versionNonce": 96480525,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "dRuaGJZ4ocylugzJDbtB8",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555898,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-recover",
+      "type": "rectangle",
+      "x": 70,
+      "y": 375,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "a9",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 351149257,
+      "version": 2,
+      "versionNonce": 1904328549,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-recover-mysql",
+          "type": "arrow"
+        },
+        {
+          "id": "BZjqrfbqlkhPsRnscHlEk",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-main",
+      "type": "rectangle",
+      "x": 405,
+      "y": 375,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aA",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1591911163,
+      "version": 4,
+      "versionNonce": 733565874,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-sched-main",
+          "type": "arrow"
+        },
+        {
+          "id": "a-main-child",
+          "type": "arrow"
+        },
+        {
+          "id": "a-main-loop",
+          "type": "arrow"
+        },
+        {
+          "id": "BVVBJsjFj4wHfdbjsXsP8",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-child",
+      "type": "rectangle",
+      "x": 740,
+      "y": 375,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aB",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 924461962,
+      "version": 3,
+      "versionNonce": 1861583419,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-main-child",
+          "type": "arrow"
+        },
+        {
+          "id": "a-child-loop",
+          "type": "arrow"
+        },
+        {
+          "id": "zTsEg_KImOAWPNVdH1rCU",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-tools",
+      "type": "rectangle",
+      "x": 70,
+      "y": 505,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aC",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1235019306,
+      "version": 3,
+      "versionNonce": 1944424086,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-loop-tools",
+          "type": "arrow"
+        },
+        {
+          "id": "a-tools-sb",
+          "type": "arrow"
+        },
+        {
+          "id": "qUHrOaP75iKzss59Prxzg",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-loop",
+      "type": "rectangle",
+      "x": 405,
+      "y": 505,
+      "width": 605,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aD",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 753752779,
+      "version": 7,
+      "versionNonce": 189284779,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-main-loop",
+          "type": "arrow"
+        },
+        {
+          "id": "a-child-loop",
+          "type": "arrow"
+        },
+        {
+          "id": "a-loop-tools",
+          "type": "arrow"
+        },
+        {
+          "id": "a-loop-llm",
+          "type": "arrow"
+        },
+        {
+          "id": "WrynQpuFEivAdLT6KezQk",
+          "type": "text"
+        },
+        {
+          "id": "a-loop-context",
+          "type": "arrow"
+        },
+        {
+          "id": "a-loop-usage",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1798551006531,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-web-api",
+      "type": "arrow",
+      "x": 205,
+      "y": 144,
+      "width": 0,
+      "height": 97,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aE",
+      "roundness": null,
+      "seed": 1284870625,
+      "version": 3,
+      "versionNonce": 1761804346,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          97
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-web",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-api",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-api-sched",
+      "type": "arrow",
+      "x": 344,
+      "y": 290,
+      "width": 57,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aF",
+      "roundness": null,
+      "seed": 1098801479,
+      "version": 3,
+      "versionNonce": 2100391764,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          57,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-api",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-sched",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-sched-main",
+      "type": "arrow",
+      "x": 540,
+      "y": 339,
+      "width": 0,
+      "height": 32,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aG",
+      "roundness": null,
+      "seed": 1668570901,
+      "version": 3,
+      "versionNonce": 1419115684,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-sched",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-main",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-main-child",
+      "type": "arrow",
+      "x": 679,
+      "y": 420,
+      "width": 57,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aH",
+      "roundness": null,
+      "seed": 250919432,
+      "version": 4,
+      "versionNonce": 1432592342,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          57,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-main",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-child",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-main-loop",
+      "type": "arrow",
+      "x": 540,
+      "y": 469,
+      "width": 0,
+      "height": 32,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aI",
+      "roundness": null,
+      "seed": 635431690,
+      "version": 4,
+      "versionNonce": 195744788,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-main",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-loop",
+        "focus": 1,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-child-loop",
+      "type": "arrow",
+      "x": 875,
+      "y": 469,
+      "width": 0,
+      "height": 32,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aJ",
+      "roundness": null,
+      "seed": 1847700935,
+      "version": 4,
+      "versionNonce": 994627552,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555900,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-child",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-loop",
+        "focus": -1,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-loop-tools",
+      "type": "arrow",
+      "x": 401,
+      "y": 550,
+      "width": 57,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aK",
+      "roundness": null,
+      "seed": 541992006,
+      "version": 3,
+      "versionNonce": 765469512,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -57,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-loop",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-tools",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-llm",
+      "type": "rectangle",
+      "x": 1200,
+      "y": 505,
+      "width": 280,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#5c6670",
+      "backgroundColor": "#f1f3f5",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aL",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1186670759,
+      "version": 2,
+      "versionNonce": 2054196083,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-loop-llm",
+          "type": "arrow"
+        },
+        {
+          "id": "4fv-mAcqdK_jH-_H_PPWi",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-loop-llm",
+      "type": "arrow",
+      "x": 1014,
+      "y": 550,
+      "width": 182,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aM",
+      "roundness": null,
+      "seed": 1469232254,
+      "version": 4,
+      "versionNonce": 496662981,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          182,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-loop",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-llm",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-redis",
+      "type": "rectangle",
+      "x": -300,
+      "y": 245,
+      "width": 240,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#5c6670",
+      "backgroundColor": "#f1f3f5",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aN",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2134710350,
+      "version": 2,
+      "versionNonce": 249830938,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-agentd-redis",
+          "type": "arrow"
+        },
+        {
+          "id": "DMMpE2SwIFqCnsIZ5t_9Q",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-agentd-redis",
+      "type": "arrow",
+      "x": 36,
+      "y": 290,
+      "width": 92,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aO",
+      "roundness": null,
+      "seed": 437569655,
+      "version": 3,
+      "versionNonce": 72627257,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -92,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-agentd",
+        "focus": -0.3835645665773011,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-redis",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-mysql",
+      "type": "rectangle",
+      "x": -300,
+      "y": 375,
+      "width": 240,
+      "height": 130,
+      "angle": 0,
+      "strokeColor": "#5c6670",
+      "backgroundColor": "#f1f3f5",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aP",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 929387391,
+      "version": 3,
+      "versionNonce": 1849912887,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-recover-mysql",
+          "type": "arrow"
+        },
+        {
+          "id": "a-sb-mysql",
+          "type": "arrow"
+        },
+        {
+          "id": "OU25OtKDqOcD-hg2MVZ9O",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-recover-mysql",
+      "type": "arrow",
+      "x": 66,
+      "y": 420,
+      "width": 122,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aQ",
+      "roundness": null,
+      "seed": 827907721,
+      "version": 4,
+      "versionNonce": 961615941,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -122,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-recover",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-mysql",
+        "focus": 0.2693050747799485,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-sandboxd",
+      "type": "rectangle",
+      "x": 40,
+      "y": 820,
+      "width": 1000,
+      "height": 180,
+      "angle": 0,
+      "strokeColor": "#2f7d4f",
+      "backgroundColor": "#eaf7ef",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aR",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1210663640,
+      "version": 4,
+      "versionNonce": 1716412846,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-sb-mysql",
+          "type": "arrow"
+        },
+        {
+          "id": "a-sb-zone",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-sandboxd-t",
+      "type": "text",
+      "x": 409,
+      "y": 834,
+      "width": 415.64453125,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#2f7d4f",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aS",
+      "roundness": null,
+      "seed": 1278442983,
+      "version": 3,
+      "versionNonce": 2052991097,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555898,
+      "link": null,
+      "locked": false,
+      "fontSize": 20,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "sandboxd：管电脑的人（只有它能碰 Docker）",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "sandboxd：管电脑的人（只有它能碰 Docker）",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-sbapi",
+      "type": "rectangle",
+      "x": 70,
+      "y": 875,
+      "width": 270,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#2f7d4f",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aT",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1170154513,
+      "version": 3,
+      "versionNonce": 1812088040,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-tools-sb",
+          "type": "arrow"
+        },
+        {
+          "id": "DCLlVRH1zFepG0__5-tsU",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-sblife",
+      "type": "rectangle",
+      "x": 405,
+      "y": 875,
+      "width": 270,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#2f7d4f",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aU",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 950001430,
+      "version": 2,
+      "versionNonce": 805486890,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "Rll6v22flbA_s6sBXQhdq",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555898,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-sbgate",
+      "type": "rectangle",
+      "x": 740,
+      "y": 875,
+      "width": 270,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#2f7d4f",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aV",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1283033172,
+      "version": 2,
+      "versionNonce": 1516361930,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "EnpCNa1tD9SyHCXdjDtMx",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555898,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-tools-sb",
+      "type": "arrow",
+      "x": 205,
+      "y": 599,
+      "width": 0,
+      "height": 272,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aW",
+      "roundness": null,
+      "seed": 699552110,
+      "version": 4,
+      "versionNonce": 1432422028,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "1CF3pwqb0dZQ2GXJpYt2o",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          272
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-tools",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-sbapi",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-sb-mysql",
+      "type": "arrow",
+      "x": 39.671262680362446,
+      "y": 817.4443503515887,
+      "width": 216.59414473095347,
+      "height": 309.8887007031774,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aX",
+      "roundness": null,
+      "seed": 1760506,
+      "version": 4,
+      "versionNonce": 156520479,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -216.59414473095347,
+          -309.8887007031774
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-sandboxd",
+        "focus": 1,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-mysql",
+        "focus": -0.38063958862323233,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-zone",
+      "type": "rectangle",
+      "x": 40,
+      "y": 1080,
+      "width": 1000,
+      "height": 260,
+      "angle": 0,
+      "strokeColor": "#c0492f",
+      "backgroundColor": "#fdf0ec",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aY",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2087043950,
+      "version": 4,
+      "versionNonce": 234628976,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-sb-zone",
+          "type": "arrow"
+        },
+        {
+          "id": "a-zone-vol",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-zone-t",
+      "type": "text",
+      "x": 64,
+      "y": 1094,
+      "width": 417.8125,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#c0492f",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aZ",
+      "roundness": null,
+      "seed": 1340321314,
+      "version": 2,
+      "versionNonce": 1359538498,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "fontSize": 20,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "沙箱：干活的电脑（不可信，看不到 API Key）",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "沙箱：干活的电脑（不可信，看不到 API Key）",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-c1",
+      "type": "rectangle",
+      "x": 70,
+      "y": 1140,
+      "width": 400,
+      "height": 170,
+      "angle": 0,
+      "strokeColor": "#c0492f",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "aa",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 451635768,
+      "version": 2,
+      "versionNonce": 1517973033,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "cUHJd7Fh5-BTlq2LaxtEB",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-c2",
+      "type": "rectangle",
+      "x": 505,
+      "y": 1140,
+      "width": 235,
+      "height": 170,
+      "angle": 0,
+      "strokeColor": "#c0492f",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "ab",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1983582866,
+      "version": 2,
+      "versionNonce": 1003928493,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "i10FgaxNM68M5dr8PIGGF",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-c3",
+      "type": "rectangle",
+      "x": 775,
+      "y": 1140,
+      "width": 235,
+      "height": 170,
+      "angle": 0,
+      "strokeColor": "#c0492f",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "ac",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1632844820,
+      "version": 2,
+      "versionNonce": 1114072280,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "bV5sVUi-rMsqXWi2tgg6X",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-sb-zone",
+      "type": "arrow",
+      "x": 540,
+      "y": 1004,
+      "width": 0,
+      "height": 72,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "ad",
+      "roundness": null,
+      "seed": 1069283513,
+      "version": 4,
+      "versionNonce": 1022698556,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "sWk8ezkrZs2luMiRphAW0",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          72
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-sandboxd",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-zone",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-vol",
+      "type": "rectangle",
+      "x": -300,
+      "y": 1180,
+      "width": 240,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#5c6670",
+      "backgroundColor": "#f1f3f5",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "ae",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 43174010,
+      "version": 3,
+      "versionNonce": 113488690,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-zone-vol",
+          "type": "arrow"
+        },
+        {
+          "id": "iMMDrVAuAUs60ztZDY5bx",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-zone-vol",
+      "type": "arrow",
+      "x": 36,
+      "y": 1225,
+      "width": 92,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "af",
+      "roundness": null,
+      "seed": 1751344959,
+      "version": 5,
+      "versionNonce": 1642378738,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -92,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-zone",
+        "focus": 0.10532894736842108,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-vol",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "c-rules",
+      "type": "richtext",
+      "x": 1180,
+      "y": 820,
+      "width": 310,
+      "height": 193.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#fff9db",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "ag",
+      "roundness": null,
+      "seed": 218917886,
+      "version": 4,
+      "versionNonce": 1417343906,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "三条规矩",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "list",
+              "listType": "number",
+              "tag": "ol",
+              "start": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "agent 循环在沙箱",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    },
+                    {
+                      "type": "text",
+                      "text": "外面",
+                      "format": 1,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    },
+                    {
+                      "type": "text",
+                      "text": "，模型写的代码拿不到 Key。",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "每步",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    },
+                    {
+                      "type": "text",
+                      "text": "先落库再执行",
+                      "format": 1,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    },
+                    {
+                      "type": "text",
+                      "text": "，崩了接着跑。",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "子会话是带 ",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    },
+                    {
+                      "type": "text",
+                      "text": "parent_id",
+                      "format": 16,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    },
+                    {
+                      "type": "text",
+                      "text": " 的会话，只许一层。",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 4,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "c-open",
+      "type": "richtext",
+      "x": 1180,
+      "y": 1080,
+      "width": 310,
+      "height": 121.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#f1f3f5",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "ah",
+      "roundness": null,
+      "seed": 862902660,
+      "version": 2,
+      "versionNonce": 998492710,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "还没定",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "用哪家的大模型 API",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "第一个真实任务是什么",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "部署用的 Linux 服务器",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "f-life",
+      "type": "frame",
+      "x": -340,
+      "y": 1460,
+      "width": 1860,
+      "height": 440,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "ai",
+      "roundness": null,
+      "seed": 287915768,
+      "version": 2,
+      "versionNonce": 1822291646,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "name": "2 · 沙箱的一生",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "s-creating",
+      "type": "rectangle",
+      "x": -300,
+      "y": 1520,
+      "width": 190,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#2f7d4f",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "aj",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 964964518,
+      "version": 4,
+      "versionNonce": 1156334368,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "t-ready",
+          "type": "arrow"
+        },
+        {
+          "id": "t-fail",
+          "type": "arrow"
+        },
+        {
+          "id": "fl3Y453pOovC2I7Zhcis6",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "s-running",
+      "type": "rectangle",
+      "x": 70,
+      "y": 1520,
+      "width": 190,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#2f7d4f",
+      "backgroundColor": "#d3f0dd",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "ak",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1556938101,
+      "version": 5,
+      "versionNonce": 1751484642,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "t-ready",
+          "type": "arrow"
+        },
+        {
+          "id": "t-idle",
+          "type": "arrow"
+        },
+        {
+          "id": "t-up",
+          "type": "arrow"
+        },
+        {
+          "id": "I4sP3-P1SECkl3daXV3G3",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "s-stopping",
+      "type": "rectangle",
+      "x": 470,
+      "y": 1520,
+      "width": 190,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#2f7d4f",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "al",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2061746407,
+      "version": 4,
+      "versionNonce": 711234038,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "t-idle",
+          "type": "arrow"
+        },
+        {
+          "id": "t-stop",
+          "type": "arrow"
+        },
+        {
+          "id": "xq-5sZDL2yfzkMIKVDcFa",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "s-stopped",
+      "type": "rectangle",
+      "x": 840,
+      "y": 1520,
+      "width": 190,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#5c6670",
+      "backgroundColor": "#f1f3f5",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "am",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 872502049,
+      "version": 5,
+      "versionNonce": 1197698261,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "t-stop",
+          "type": "arrow"
+        },
+        {
+          "id": "t-wake",
+          "type": "arrow"
+        },
+        {
+          "id": "t-del",
+          "type": "arrow"
+        },
+        {
+          "id": "eycCTWM4AM-aG8uf19j13",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "s-starting",
+      "type": "rectangle",
+      "x": 470,
+      "y": 1700,
+      "width": 190,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#2f7d4f",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "an",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 961945998,
+      "version": 4,
+      "versionNonce": 1221145620,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "t-wake",
+          "type": "arrow"
+        },
+        {
+          "id": "t-up",
+          "type": "arrow"
+        },
+        {
+          "id": "_rK-m3eorog5dBpnqVcdi",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "s-failed",
+      "type": "rectangle",
+      "x": -300,
+      "y": 1700,
+      "width": 190,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#c0492f",
+      "backgroundColor": "#fdf0ec",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "ao",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1514879172,
+      "version": 3,
+      "versionNonce": 157206946,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "t-fail",
+          "type": "arrow"
+        },
+        {
+          "id": "rf1s8MOLZI-Er0bxWN7cK",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "s-deleted",
+      "type": "rectangle",
+      "x": 1290,
+      "y": 1520,
+      "width": 190,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#5c6670",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "ap",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2078054285,
+      "version": 3,
+      "versionNonce": 903892588,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "t-del",
+          "type": "arrow"
+        },
+        {
+          "id": "t-5D62eyA-AL_AXA1niFV",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "t-ready",
+      "type": "arrow",
+      "x": -106,
+      "y": 1560,
+      "width": 172,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "aq",
+      "roundness": null,
+      "seed": 208858403,
+      "version": 4,
+      "versionNonce": 1514772493,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "MbNy4MPQTugOtZKpUH5yZ",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          172,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "s-creating",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "s-running",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "t-idle",
+      "type": "arrow",
+      "x": 264,
+      "y": 1560,
+      "width": 202,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "ar",
+      "roundness": null,
+      "seed": 101684604,
+      "version": 4,
+      "versionNonce": 1701800882,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "2eMIsxpe6zn5VAVpeZlK5",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          202,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "s-running",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "s-stopping",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "t-stop",
+      "type": "arrow",
+      "x": 664,
+      "y": 1560,
+      "width": 172,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "as",
+      "roundness": null,
+      "seed": 2110434017,
+      "version": 4,
+      "versionNonce": 1165404800,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "0kUn6EIErcnelB-p4GT01",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          172,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "s-stopping",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "s-stopped",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "t-wake",
+      "type": "arrow",
+      "x": 931.4353475375941,
+      "y": 1601.8147321626793,
+      "width": 267.8706950751881,
+      "height": 136.37053567464136,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "at",
+      "roundness": null,
+      "seed": 120851132,
+      "version": 4,
+      "versionNonce": 2117765752,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "rmX5Y0z1wmp7gu1mSTb1o",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -267.8706950751881,
+          136.37053567464136
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "s-stopped",
+        "focus": 0.4194135040718344,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "s-starting",
+        "focus": -0.6111979646309598,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "t-up",
+      "type": "arrow",
+      "x": 466.3646818171186,
+      "y": 1738.3313293586773,
+      "width": 297.7293636342372,
+      "height": 136.66265871735482,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "au",
+      "roundness": null,
+      "seed": 1970669030,
+      "version": 4,
+      "versionNonce": 2089348932,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "pm-izzUj5p2IL6Wafk6iN",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -297.7293636342372,
+          -136.66265871735482
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "s-starting",
+        "focus": 0.575740922851468,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "s-running",
+        "focus": -0.44140969559850923,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "t-fail",
+      "type": "arrow",
+      "x": -205,
+      "y": 1604,
+      "width": 0,
+      "height": 92,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "av",
+      "roundness": null,
+      "seed": 462122201,
+      "version": 4,
+      "versionNonce": 1290975996,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "uji8jzmEJY4mjt9M-Wm81",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          92
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "s-creating",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "s-failed",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "t-del",
+      "type": "arrow",
+      "x": 1034,
+      "y": 1560,
+      "width": 252,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "aw",
+      "roundness": null,
+      "seed": 1151551263,
+      "version": 4,
+      "versionNonce": 699468805,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "pJ6tCqVr8VpN4SX9BssEc",
+          "type": "text"
+        }
+      ],
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          252,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "s-stopped",
+        "focus": 0,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "s-deleted",
+        "focus": 0,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "c-life",
+      "type": "richtext",
+      "x": 1040,
+      "y": 1670,
+      "width": 450,
+      "height": 193.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#fff9db",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "ax",
+      "roundness": null,
+      "seed": 1297951451,
+      "version": 2,
+      "versionNonce": 1487474408,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "要写对的地方",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "停了以后",
+                      "format": 1,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    },
+                    {
+                      "type": "text",
+                      "text": "：文件在，内存和进程不在。",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "抢状态",
+                      "format": 1,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    },
+                    {
+                      "type": "text",
+                      "text": "：回收和新请求同时到，用带条件的 UPDATE 只让一方成功。",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "对账",
+                      "format": 1,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    },
+                    {
+                      "type": "text",
+                      "text": "：启动时和定期比对数据库与 Docker，清掉孤儿容器。",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "任何状态都能删除，图上只画了一条。",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "f-stage",
+      "type": "frame",
+      "x": -340,
+      "y": 1970,
+      "width": 1860,
+      "height": 320,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "ay",
+      "roundness": null,
+      "seed": 1285904953,
+      "version": 4,
+      "versionNonce": 83537471,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "name": "3 · 分六个阶段做，过了验收再往下",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 4,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "g-1",
+      "type": "richtext",
+      "x": -315,
+      "y": 2030,
+      "width": 288,
+      "height": 193.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#eaf3fc",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-stage",
+      "index": "az",
+      "roundness": null,
+      "seed": 147438143,
+      "version": 3,
+      "versionNonce": 1173248062,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "阶段 1 · 最小 agent",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "命令行对话，五个工具",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "bash 进容器跑，超时强杀",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "派一个子会话",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "验收：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "说一句话，它在容器里跑完再回答。",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "参考：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "Pi",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "g-2",
+      "type": "richtext",
+      "x": -12,
+      "y": 2030,
+      "width": 288,
+      "height": 193.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#eaf7ef",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-stage",
+      "index": "b00",
+      "roundness": null,
+      "seed": 333610860,
+      "version": 3,
+      "versionNonce": 845764287,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "阶段 2 · 沙箱服务",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "状态机、闲置回收、对账",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "并发上限、资源限额",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "能上外网，碰不到内网",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "验收：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "100 个请求同时唤醒，只启动一次。",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "参考：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "E2B",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "g-3",
+      "type": "richtext",
+      "x": 291,
+      "y": 2030,
+      "width": 288,
+      "height": 193.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#fff9db",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-stage",
+      "index": "b01",
+      "roundness": null,
+      "seed": 236783733,
+      "version": 3,
+      "versionNonce": 257835264,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "阶段 3 · 持久化",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "断点恢复、后台子会话",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "上下文压缩、中途插话",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "用量和预算",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "验收：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "干到一半 kill -9，重启后接着跑。",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "参考：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "Pi Durable",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "g-4",
+      "type": "richtext",
+      "x": 594,
+      "y": 2030,
+      "width": 288,
+      "height": 169.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#f3f0ff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-stage",
+      "index": "b02",
+      "roundness": null,
+      "seed": 334426108,
+      "version": 4,
+      "versionNonce": 1258103984,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "阶段 4 · 每天能用",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "上云、网页、定时、通知",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "审批、搜索、记忆",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "备份、小评测",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "验收：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "自己连续用一周。",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "参考：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "pi-superagent",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 4,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "g-5",
+      "type": "richtext",
+      "x": 897,
+      "y": 2030,
+      "width": 288,
+      "height": 193.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#fdf0ec",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-stage",
+      "index": "b03",
+      "roundness": null,
+      "seed": 1789147057,
+      "version": 3,
+      "versionNonce": 1977672430,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555899,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "阶段 5 · 做扎实",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "多实例、租约锁",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "预热池、指标",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "压测，pprof",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "验收：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "优化前后的 P95 / P99 对比表。",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "参考：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "靠自己测",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "gPu0gb14nkCpEI0kjXagl",
+      "type": "text",
+      "x": -240,
+      "y": 82.5,
+      "width": 20,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b04",
+      "roundness": null,
+      "seed": 230425608,
+      "version": 1,
+      "versionNonce": 1523844915,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555901,
+      "link": null,
+      "locked": false,
+      "fontSize": 20,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-you",
+      "originalText": "你",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "你",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "AP5qttbfcDbLlhVjBFvC7",
+      "type": "text",
+      "x": 98.328125,
+      "y": 65,
+      "width": 213.34375,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b05",
+      "roundness": null,
+      "seed": 1359515076,
+      "version": 3,
+      "versionNonce": 148967124,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798551006627,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-web",
+      "originalText": "网页 / 命令行\n对话 · 文件 · 任务 · 记忆 · 记录\n阶段 1 命令行，阶段 4 网页",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "网页 / 命令行\n对话 · 文件 · 任务 · 记忆 · 记录\n阶段 1 命令行，阶段 4 网页",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "WTqdfmReqbDdp4mGme4og",
+      "type": "text",
+      "x": -87,
+      "y": 86.25,
+      "width": 84,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b06",
+      "roundness": null,
+      "seed": 153974166,
+      "version": 1,
+      "versionNonce": 1454527901,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555902,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "a-you-web",
+      "originalText": "交代完就能走",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "交代完就能走",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "fPN8xvAXM25UyW3ULq781",
+      "type": "text",
+      "x": 118.98828125,
+      "y": 260,
+      "width": 172.0234375,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b07",
+      "roundness": null,
+      "seed": 297018684,
+      "version": 2,
+      "versionNonce": 808746169,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555902,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-api",
+      "originalText": "接入层\nHTTP + SSE，断线能续\n阶段 3 · 参考 Pi Durable",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "接入层\nHTTP + SSE，断线能续\n阶段 3 · 参考 Pi Durable",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "RvY9bolHavSeBw2cf2DZ4",
+      "type": "text",
+      "x": 442.63671875,
+      "y": 260,
+      "width": 194.7265625,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b08",
+      "roundness": null,
+      "seed": 398089965,
+      "version": 3,
+      "versionNonce": 2011346262,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798540447836,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-sched",
+      "originalText": "调度\n按会话排队 · 定时任务\n阶段 3、4 · 参考 Pi Durable",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "调度\n按会话排队 · 定时任务\n阶段 3、4 · 参考 Pi Durable",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "dRuaGJZ4ocylugzJDbtB8",
+      "type": "text",
+      "x": 763,
+      "y": 260,
+      "width": 224,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b09",
+      "roundness": null,
+      "seed": 976137655,
+      "version": 5,
+      "versionNonce": 2042051130,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798551006627,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-approve",
+      "originalText": "审批与通知\n对外动作先问你，有结果才打扰\n阶段 4 · 参考 pi-superagent",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "审批与通知\n对外动作先问你，有结果才打扰\n阶段 4 · 参考 pi-superagent",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "BZjqrfbqlkhPsRnscHlEk",
+      "type": "text",
+      "x": 120.0859375,
+      "y": 390,
+      "width": 169.828125,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0A",
+      "roundness": null,
+      "seed": 1007802276,
+      "version": 3,
+      "versionNonce": 1608715838,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798540447836,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-recover",
+      "originalText": "断点恢复\n重启后从上一步接着跑\n阶段 3 · 参考 Pi Durable",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "断点恢复\n重启后从上一步接着跑\n阶段 3 · 参考 Pi Durable",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "BVVBJsjFj4wHfdbjsXsP8",
+      "type": "text",
+      "x": 448.4296875,
+      "y": 390,
+      "width": 183.140625,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0B",
+      "roundness": null,
+      "seed": 947878731,
+      "version": 2,
+      "versionNonce": 674040859,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555903,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-main",
+      "originalText": "主会话\n跟你说话，用 spawn 派活\n阶段 1 · 参考 Pi",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "主会话\n跟你说话，用 spawn 派活\n阶段 1 · 参考 Pi",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "zTsEg_KImOAWPNVdH1rCU",
+      "type": "text",
+      "x": 777.63671875,
+      "y": 390,
+      "width": 194.7265625,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0C",
+      "roundness": null,
+      "seed": 712788921,
+      "version": 3,
+      "versionNonce": 563822362,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798540447836,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-child",
+      "originalText": "子会话（同时最多 3 个）\n只领任务，只交结论\n阶段 1、3 · 参考 Pi Durable",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "子会话（同时最多 3 个）\n只领任务，只交结论\n阶段 1、3 · 参考 Pi Durable",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "qUHrOaP75iKzss59Prxzg",
+      "type": "text",
+      "x": 92.0546875,
+      "y": 520,
+      "width": 225.890625,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0D",
+      "roundness": null,
+      "seed": 1916119598,
+      "version": 3,
+      "versionNonce": 839846913,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555903,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-tools",
+      "originalText": "工具\nread · write · edit · bash · spawn\n阶段 1，搜索在 4，MCP 在 6",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "工具\nread · write · edit · bash · spawn\n阶段 1，搜索在 4，MCP 在 6",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "WrynQpuFEivAdLT6KezQk",
+      "type": "text",
+      "x": 552.80078125,
+      "y": 520,
+      "width": 309.3984375,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0E",
+      "roundness": null,
+      "seed": 431948147,
+      "version": 3,
+      "versionNonce": 1704802562,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798540447836,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-loop",
+      "originalText": "agent 循环（主会话和子会话共用一套）\n调模型 → 执行工具 → 每步先落库\n阶段 1，落库在阶段 3 · 参考 Pi、Pi Durable",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "agent 循环（主会话和子会话共用一套）\n调模型 → 执行工具 → 每步先落库\n阶段 1，落库在阶段 3 · 参考 Pi、Pi Durable",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "4fv-mAcqdK_jH-_H_PPWi",
+      "type": "text",
+      "x": 1244,
+      "y": 530,
+      "width": 192,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0F",
+      "roundness": null,
+      "seed": 289946994,
+      "version": 1,
+      "versionNonce": 1379789895,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555903,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-llm",
+      "originalText": "大模型 API\n流式返回，限流时退避重试",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "大模型 API\n流式返回，限流时退避重试",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "DMMpE2SwIFqCnsIZ5t_9Q",
+      "type": "text",
+      "x": -260,
+      "y": 260,
+      "width": 160,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0G",
+      "roundness": null,
+      "seed": 1682924564,
+      "version": 3,
+      "versionNonce": 2084877773,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555903,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-redis",
+      "originalText": "Redis\n多实例时的会话租约锁\n阶段 5 · 自己设计",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "Redis\n多实例时的会话租约锁\n阶段 5 · 自己设计",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "OU25OtKDqOcD-hg2MVZ9O",
+      "type": "text",
+      "x": -265.3359375,
+      "y": 400,
+      "width": 170.671875,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0H",
+      "roundness": null,
+      "seed": 2093734057,
+      "version": 2,
+      "versionNonce": 886104140,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555903,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-mysql",
+      "originalText": "MySQL\n会话 · 每一步 · 沙箱状态\n定时任务 · 记忆 · 用量\n阶段 2 起",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "MySQL\n会话 · 每一步 · 沙箱状态\n定时任务 · 记忆 · 用量\n阶段 2 起",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "DCLlVRH1zFepG0__5-tsU",
+      "type": "text",
+      "x": 98.328125,
+      "y": 895,
+      "width": 213.34375,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0I",
+      "roundness": null,
+      "seed": 1583123689,
+      "version": 3,
+      "versionNonce": 1436582308,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-sbapi",
+      "originalText": "沙箱接口\n创建 · 执行 · 文件 · 停止 · 删除\n阶段 2 · 参考 E2B",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "沙箱接口\n创建 · 执行 · 文件 · 停止 · 删除\n阶段 2 · 参考 E2B",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "Rll6v22flbA_s6sBXQhdq",
+      "type": "text",
+      "x": 454.6640625,
+      "y": 895,
+      "width": 170.671875,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0J",
+      "roundness": null,
+      "seed": 1996063599,
+      "version": 3,
+      "versionNonce": 1149504576,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-sblife",
+      "originalText": "生命周期\n状态机 · 闲置回收 · 对账\n阶段 2 · 参考 E2B",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "生命周期\n状态机 · 闲置回收 · 对账\n阶段 2 · 参考 E2B",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "EnpCNa1tD9SyHCXdjDtMx",
+      "type": "text",
+      "x": 757.64453125,
+      "y": 895,
+      "width": 234.7109375,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0K",
+      "roundness": null,
+      "seed": 1925721459,
+      "version": 4,
+      "versionNonce": 245193707,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798540447836,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-sbgate",
+      "originalText": "准入与限额\n并发上限 · 排队 · 满了回 429\n阶段 2，预热池阶段 5 · 参考 E2B",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "准入与限额\n并发上限 · 排队 · 满了回 429\n阶段 2，预热池阶段 5 · 参考 E2B",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 3,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "1CF3pwqb0dZQ2GXJpYt2o",
+      "type": "text",
+      "x": 158.72412109375,
+      "y": 726.25,
+      "width": 92.5517578125,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0L",
+      "roundness": null,
+      "seed": 1467680895,
+      "version": 3,
+      "versionNonce": 1991869505,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798551006627,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "a-tools-sb",
+      "originalText": "HTTP，带超时",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "HTTP，带超时",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "cUHJd7Fh5-BTlq2LaxtEB",
+      "type": "text",
+      "x": 178.86328125,
+      "y": 1185,
+      "width": 182.2734375,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0M",
+      "roundness": null,
+      "seed": 1302782939,
+      "version": 2,
+      "versionNonce": 533257348,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-c1",
+      "originalText": "会话 A 的容器：运行中\n/workspace\n主会话的文件\nsub/<id>/ 各子会话的文件",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "会话 A 的容器：运行中\n/workspace\n主会话的文件\nsub/<id>/ 各子会话的文件",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "i10FgaxNM68M5dr8PIGGF",
+      "type": "text",
+      "x": 572.71875,
+      "y": 1205,
+      "width": 99.5625,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0N",
+      "roundness": null,
+      "seed": 1146653928,
+      "version": 2,
+      "versionNonce": 584349692,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-c2",
+      "originalText": "会话 B 的容器\n运行中",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "会话 B 的容器\n运行中",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "bV5sVUi-rMsqXWi2tgg6X",
+      "type": "text",
+      "x": 828.5,
+      "y": 1205,
+      "width": 128,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0O",
+      "roundness": null,
+      "seed": 287600800,
+      "version": 2,
+      "versionNonce": 813703028,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-c3",
+      "originalText": "会话 C 的容器\n已停止，文件还在",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "会话 C 的容器\n已停止，文件还在",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "sWk8ezkrZs2luMiRphAW0",
+      "type": "text",
+      "x": 504.60009765625,
+      "y": 1031.25,
+      "width": 70.7998046875,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0P",
+      "roundness": null,
+      "seed": 708749765,
+      "version": 2,
+      "versionNonce": 1850116775,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "a-sb-zone",
+      "originalText": "Docker API",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "Docker API",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "iMMDrVAuAUs60ztZDY5bx",
+      "type": "text",
+      "x": -252,
+      "y": 1195,
+      "width": 144,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0Q",
+      "roundness": null,
+      "seed": 151523496,
+      "version": 2,
+      "versionNonce": 1468122950,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-vol",
+      "originalText": "Docker 卷\n容器停了，文件也在\n阶段 2",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "Docker 卷\n容器停了，文件也在\n阶段 2",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "fl3Y453pOovC2I7Zhcis6",
+      "type": "text",
+      "x": -233.4609375,
+      "y": 1540,
+      "width": 56.921875,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0R",
+      "roundness": null,
+      "seed": 1183790823,
+      "version": 2,
+      "versionNonce": 1814781865,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "s-creating",
+      "originalText": "creating\n创建中",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "creating\n创建中",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "I4sP3-P1SECkl3daXV3G3",
+      "type": "text",
+      "x": 138.3125,
+      "y": 1540,
+      "width": 53.375,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0S",
+      "roundness": null,
+      "seed": 13839814,
+      "version": 2,
+      "versionNonce": 1849584682,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "s-running",
+      "originalText": "running\n运行中",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "running\n运行中",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "xq-5sZDL2yfzkMIKVDcFa",
+      "type": "text",
+      "x": 534.75390625,
+      "y": 1540,
+      "width": 60.4921875,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0T",
+      "roundness": null,
+      "seed": 958829967,
+      "version": 2,
+      "versionNonce": 2032226391,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "s-stopping",
+      "originalText": "stopping\n停止中",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "stopping\n停止中",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "eycCTWM4AM-aG8uf19j13",
+      "type": "text",
+      "x": 906.53125,
+      "y": 1540,
+      "width": 56.9375,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0U",
+      "roundness": null,
+      "seed": 1655604349,
+      "version": 2,
+      "versionNonce": 1993124158,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "s-stopped",
+      "originalText": "stopped\n已停止",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "stopped\n已停止",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "_rK-m3eorog5dBpnqVcdi",
+      "type": "text",
+      "x": 538.765625,
+      "y": 1720,
+      "width": 52.46875,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0V",
+      "roundness": null,
+      "seed": 1962471591,
+      "version": 2,
+      "versionNonce": 361952617,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "s-starting",
+      "originalText": "starting\n唤醒中",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "starting\n唤醒中",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "rf1s8MOLZI-Er0bxWN7cK",
+      "type": "text",
+      "x": -224.125,
+      "y": 1720,
+      "width": 38.25,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0W",
+      "roundness": null,
+      "seed": 401480290,
+      "version": 2,
+      "versionNonce": 1958517565,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "s-failed",
+      "originalText": "failed\n失败",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "failed\n失败",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "t-5D62eyA-AL_AXA1niFV",
+      "type": "text",
+      "x": 1318.28515625,
+      "y": 1540,
+      "width": 133.4296875,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0X",
+      "roundness": null,
+      "seed": 304686969,
+      "version": 2,
+      "versionNonce": 1893006756,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "s-deleted",
+      "originalText": "deleting → deleted\n已删除",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "deleting → deleted\n已删除",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "MbNy4MPQTugOtZKpUH5yZ",
+      "type": "text",
+      "x": -34,
+      "y": 1551.25,
+      "width": 28,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0Y",
+      "roundness": null,
+      "seed": 884902757,
+      "version": 2,
+      "versionNonce": 1819035950,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "t-ready",
+      "originalText": "就绪",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "就绪",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "2eMIsxpe6zn5VAVpeZlK5",
+      "type": "text",
+      "x": 337,
+      "y": 1551.25,
+      "width": 56,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0Z",
+      "roundness": null,
+      "seed": 1388254265,
+      "version": 2,
+      "versionNonce": 1615508091,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "t-idle",
+      "originalText": "闲置超时",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "闲置超时",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "0kUn6EIErcnelB-p4GT01",
+      "type": "text",
+      "x": 722,
+      "y": 1551.25,
+      "width": 56,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0a",
+      "roundness": null,
+      "seed": 83053517,
+      "version": 2,
+      "versionNonce": 907756355,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "t-stop",
+      "originalText": "进程退出",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "进程退出",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "rmX5Y0z1wmp7gu1mSTb1o",
+      "type": "text",
+      "x": 762.5,
+      "y": 1661.25,
+      "width": 70,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0b",
+      "roundness": null,
+      "seed": 2089331695,
+      "version": 2,
+      "versionNonce": 1392434594,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555904,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "t-wake",
+      "originalText": "新请求到了",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "新请求到了",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "pm-izzUj5p2IL6Wafk6iN",
+      "type": "text",
+      "x": 282.5,
+      "y": 1661.25,
+      "width": 70,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0c",
+      "roundness": null,
+      "seed": 20033679,
+      "version": 2,
+      "versionNonce": 1342661079,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555905,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "t-up",
+      "originalText": "只启动一次",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "只启动一次",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "uji8jzmEJY4mjt9M-Wm81",
+      "type": "text",
+      "x": -233,
+      "y": 1641.25,
+      "width": 56,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0d",
+      "roundness": null,
+      "seed": 208166296,
+      "version": 2,
+      "versionNonce": 2027682997,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555905,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "t-fail",
+      "originalText": "启动失败",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "启动失败",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "pJ6tCqVr8VpN4SX9BssEc",
+      "type": "text",
+      "x": 1132,
+      "y": 1551.25,
+      "width": 56,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-life",
+      "index": "b0e",
+      "roundness": null,
+      "seed": 992916149,
+      "version": 2,
+      "versionNonce": 996286200,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798539555905,
+      "link": null,
+      "locked": false,
+      "fontSize": 14,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "t-del",
+      "originalText": "你删除它",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "你删除它",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 2,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-context",
+      "type": "rectangle",
+      "x": 405,
+      "y": 635,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0f",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1154059091,
+      "version": 2,
+      "versionNonce": 1085913120,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-loop-context",
+          "type": "arrow"
+        },
+        {
+          "id": "7UvrUR56Q537gNWCBSyqC",
+          "type": "text"
+        }
+      ],
+      "updated": 1798551006531,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "n-usage",
+      "type": "rectangle",
+      "x": 740,
+      "y": 635,
+      "width": 270,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#2b6cb0",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0g",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 386491424,
+      "version": 2,
+      "versionNonce": 1624572759,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "a-loop-usage",
+          "type": "arrow"
+        },
+        {
+          "id": "BR2MtggHhydG4Aem15mI0",
+          "type": "text"
+        }
+      ],
+      "updated": 1798551006531,
+      "link": null,
+      "locked": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-loop-context",
+      "type": "arrow",
+      "x": 553.0398931044355,
+      "y": 598.763720669525,
+      "width": 11.685490386707102,
+      "height": 32.47255866094997,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0h",
+      "roundness": null,
+      "seed": 338291230,
+      "version": 3,
+      "versionNonce": 1094114764,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798551006531,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -11.685490386707102,
+          32.47255866094997
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-loop",
+        "focus": -1,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-context",
+        "focus": 0.11041595877707146,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "a-loop-usage",
+      "type": "arrow",
+      "x": 861.9601068955645,
+      "y": 598.763720669525,
+      "width": 11.685490386707102,
+      "height": 32.47255866094997,
+      "angle": 0,
+      "strokeColor": "#495057",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0i",
+      "roundness": null,
+      "seed": 627898477,
+      "version": 3,
+      "versionNonce": 903351759,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798551006531,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          11.685490386707102,
+          32.47255866094997
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "n-loop",
+        "focus": 1,
+        "gap": 4
+      },
+      "endBinding": {
+        "elementId": "n-usage",
+        "focus": -0.11041595877707146,
+        "gap": 4
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "g-6",
+      "type": "richtext",
+      "x": 1200,
+      "y": 2030,
+      "width": 288,
+      "height": 193.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#f1f3f5",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-stage",
+      "index": "b0j",
+      "roundness": null,
+      "seed": 920103871,
+      "version": 1,
+      "versionNonce": 651026242,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798551006531,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "阶段 6 · 按需扩展",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "list",
+              "listType": "bullet",
+              "tag": "ul",
+              "start": 1,
+              "children": [
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "MCP 接第三方、技能",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "webhook、浏览器",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "type": "listitem",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "多模型",
+                      "format": 0,
+                      "detail": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "format": "",
+                  "indent": 0,
+                  "textFormat": 0,
+                  "textStyle": "",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "顺序：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "哪个最影响日常使用就先做哪个。",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "参考：",
+                  "format": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                },
+                {
+                  "type": "text",
+                  "text": "pi-superagent、MCP",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "7UvrUR56Q537gNWCBSyqC",
+      "type": "text",
+      "x": 430.1875,
+      "y": 650,
+      "width": 219.625,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0k",
+      "roundness": null,
+      "seed": 53852441,
+      "version": 1,
+      "versionNonce": 2112033654,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798551006531,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-context",
+      "originalText": "上下文与记忆\n截断 · 压缩 · 跨会话记忆\n阶段 1、3、4 · 参考 Pi Durable",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "上下文与记忆\n截断 · 压缩 · 跨会话记忆\n阶段 1、3、4 · 参考 Pi Durable",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "BR2MtggHhydG4Aem15mI0",
+      "type": "text",
+      "x": 770.984375,
+      "y": 650,
+      "width": 208.03125,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0l",
+      "roundness": null,
+      "seed": 102566845,
+      "version": 1,
+      "versionNonce": 1358722115,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798551006536,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "n-usage",
+      "originalText": "用量与预算\n每步记 token 和钱，超了就停\n阶段 3 · 自己设计",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "text": "用量与预算\n每步记 token 和钱，超了就停\n阶段 3 · 自己设计",
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    },
+    {
+      "id": "c-progress",
+      "type": "richtext",
+      "x": 1200,
+      "y": 345,
+      "width": 280,
+      "height": 145.2,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#eaf7ef",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "f-arch",
+      "index": "b0m",
+      "roundness": null,
+      "seed": 108662987,
+      "version": 1,
+      "versionNonce": 1590151004,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798634159982,
+      "link": null,
+      "locked": false,
+      "content": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "heading",
+              "tag": "h3",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "12-30 做到这里",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "命令行 → 模型这条线走通了：问一句，答一句。循环和工具还没做。",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "细节看「12-30 · 步 1 笔记」这一页。",
+                  "format": 0,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "textFormat": 0,
+              "textStyle": "",
+              "version": 1
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "version": 1
+        }
+      },
+      "customData": {
+        "ryugiAuthor": "agent",
+        "ryugiRev": 1,
+        "ryugiLastBy": "agent"
+      }
+    }
+  ],
+  "appState": {
+    "name": "个人 cloud agent 框架",
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

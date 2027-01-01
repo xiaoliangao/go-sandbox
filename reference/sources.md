@@ -35,7 +35,7 @@
 
 ### 阶段 3：Pi Durable
 
-先读 [README](https://github.com/earendil-works/pi/blob/d5c6ac060b/packages/durable/README.md) 的 Concepts、Persist and Resume、Tools、Abort and Subagents。完整规格有 7700 多行，不用读。再看这几个小例子：
+先读 [README](https://github.com/earendil-works/pi/blob/d5c6ac060b/packages/durable/README.md) 的 Concepts、Persist and Resume、Tools、Compaction、Abort and Subagents。完整规格有 7700 多行，不用读。再看这几个小例子：
 
 | 例子 | 看什么 |
 |---|---|
@@ -45,11 +45,13 @@
 | [21-subagent-foreground.ts](https://github.com/earendil-works/pi/blob/d5c6ac060b/packages/durable/test/examples/21-subagent-foreground.ts) | 前台子会话，重启后不重复派 |
 | [22-subagent-background.ts](https://github.com/earendil-works/pi/blob/d5c6ac060b/packages/durable/test/examples/22-subagent-background.ts) | 后台子会话 |
 | [28-sandbox-per-conversation.ts](https://github.com/earendil-works/pi/blob/d5c6ac060b/packages/durable/test/examples/28-sandbox-per-conversation.ts) | 一个会话对应一个沙箱 |
+| [24-compaction.ts](https://github.com/earendil-works/pi/blob/d5c6ac060b/packages/durable/test/examples/24-compaction.ts) | 长对话怎么总结旧消息 |
 
 ### 阶段 4：pi-superagent
 
 - [PHILOSOPHY.md](https://github.com/0x7067/pi-superagent/blob/736cfdd6b8/PHILOSOPHY.md)：少打扰人，只在需要决定、做不下去、有结果时才说话。
 - [architecture.md](https://github.com/0x7067/pi-superagent/blob/736cfdd6b8/docs/architecture.md)：看 The pieces、What survives an eviction、Approvals 三节。
+- [memory.ts](https://github.com/0x7067/pi-superagent/blob/736cfdd6b8/src/memory.ts)：记忆怎么存、怎么放进提示词。
 - [durability.md](https://github.com/0x7067/pi-superagent/blob/736cfdd6b8/docs/durability.md)：逐条列出每种工作崩溃后会怎样，可以照着给自己的项目写一份。
 - [39-ask-a-person.ts](https://github.com/earendil-works/pi/blob/d5c6ac060b/packages/durable/test/examples/39-ask-a-person.ts)：等人审批时不占着进程。
 
@@ -72,6 +74,11 @@
 
 - [Gemini 的 OpenAI 兼容接口](https://ai.google.dev/gemini-api/docs/openai)：第 1 步，看 REST 示例；第 3 步看 Function calling。
 - [Gemini 思考签名](https://ai.google.dev/gemini-api/docs/thought-signatures?generate-content=true#openai)：第 3 步，调工具时必须原样带回。
+
+## 阶段 6：能力扩展
+
+- [MCP 官网](https://modelcontextprotocol.io)、[官方 Go SDK](https://github.com/modelcontextprotocol/go-sdk)
+- [pi-superagent 的 skills.ts](https://github.com/0x7067/pi-superagent/blob/736cfdd6b8/src/skills.ts)：技能怎么存、怎么用。
 
 ## Docker
 
